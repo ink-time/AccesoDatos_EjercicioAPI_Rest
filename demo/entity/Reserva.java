@@ -15,6 +15,8 @@ public class Reserva {
     private LocalDate date;
     private LocalTime startHour;
     private LocalTime endHour;
+    @OneToOne(cascade = CascadeType.ALL)
+    @JoinColumn(name = "id_aula", referencedColumnName = "id")
     private Aula classroom;
     private long classroomId; // I have added this because of the attribute mentioned below, buut Idk if its necessary, when we already have the Aula object.
 
