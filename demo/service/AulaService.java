@@ -23,6 +23,7 @@ public AulaService(AulaRepository aulaRepository) {
     public Aula getById(long id){
         if(aulaRepository.findById() == null){
             System.err.println("Classroom not found!");
+            return null;
         }else{
             return aulaRepository.findById(); 
         }
