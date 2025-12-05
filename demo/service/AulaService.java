@@ -3,6 +3,7 @@ package com.example.demo.service;
 import java.util.List;
 import com.example.demo.entity.Aula; // We need this import to use Aula objects
 
+@Service
 public interface AulaService {
 private final AulaRepository aulaRepository;
 
