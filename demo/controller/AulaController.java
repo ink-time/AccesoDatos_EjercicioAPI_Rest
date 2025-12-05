@@ -1,6 +1,6 @@
 package com.example.demo.controller;
 import org.springframework.web.bind.annotation.*;
-
+import com.example.demo.entity.Aula; // We need this import to use Aula type objects
 import java.util.List;
 
 @RestController
@@ -26,6 +26,17 @@ public class AulaController {
     @GetMapping("/{id}")
     public Aula getById(@PathVariable long id) {
        return aulaService.getById(id);
+       
+    }
+
+    public Aula getByName(@PathVariable String name) {
+       return aulaService.getByName(name);
+       
+    }
+
+    public Aula getByBuilding(@PathVariable String building) {
+       return aulaService.getByBuilding(building);
+       
     }
 
 
