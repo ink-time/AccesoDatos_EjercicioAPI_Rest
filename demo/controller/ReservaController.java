@@ -3,7 +3,8 @@ package com.example.demo.controller;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
-
+@RestController
+@RequestMapping("/reserva")
 public class ReservaController {
 
     private final ReservaService reservaService;

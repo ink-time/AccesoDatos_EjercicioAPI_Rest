@@ -13,6 +13,4 @@ public interface AulaRepository extends JpaRepository<Aula, String> {
     // Buscar por coincidencia parcial
     List<Usuario> findByNombreContaining(String texto);
 
-    // Buscar por rol
-    List<Usuario> findByRolesNombre(String nombreRol);
 }
